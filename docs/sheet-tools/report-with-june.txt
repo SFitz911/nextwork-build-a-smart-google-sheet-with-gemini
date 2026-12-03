@@ -1,0 +1,23 @@
+raw rows 238, duplicates removed 8, clean orders 230
+
+product names: ['Breakfast Blend', 'Chamomile', 'Earl Grey', 'Earl grey ', 'Gift Box Large', 'Gift Box Small', 'Jasmine Pearls', 'Peppermint', 'Sencha', 'earl grey', 'gift box - small', 'iced peach', 'jasmine pearls'] -> ['Breakfast Blend', 'Chamomile', 'Earl Grey', 'Gift Box Large', 'Gift Box Small', 'Iced Peach', 'Jasmine Pearls', 'Peppermint', 'Sencha']
+
+dates parsed: 2026-03-01 .. 2026-06-28
+
+sales by month/region:
+region    North  South
+month                 
+2026-03   549.0  844.5
+2026-04  1209.0  971.0
+2026-05  1411.0  880.5
+2026-06   558.0  512.0
+
+sales by month/category:
+category  Black    Gift  Green  Herbal  Unsorted
+month                                           
+2026-03   173.5   756.0  246.0   218.0       0.0
+2026-04   152.0  1560.0  373.0    95.0       0.0
+2026-05   176.0  1754.0  242.0   119.5       0.0
+2026-06    71.5   736.0  112.0    40.5     110.0
+
+total sales 6935.00; Mar->May growth 64.4%

@@ -1,0 +1,31 @@
+{
+ "title": "Cleaning and summarising order data (local stand-in + local checks)",
+ "out": "docs/transcript.md",
+ "steps": [
+  {
+   "heading": "Cleaning rules"
+  },
+  {
+   "say": "I have a CSV of 190 made-up online orders from a tea shop with columns order_id, date, product, qty, unit_price. Some dates are text like 'Mar 3', some product names differ ('Earl grey', 'earl Grey'), and there are duplicate order ids. Write cleaning rules and a Sales column formula (qty x unit_price) for a spreadsheet."
+  },
+  {
+   "heading": "Sorting products into groups"
+  },
+  {
+   "say": "Give a single spreadsheet formula that puts each product into Black, Green, Herbal or Gift based on its name, for these products: Earl Grey, Breakfast Blend, Sencha, Jasmine Pearls, Chamomile, Peppermint, Gift Box Small, Gift Box Large."
+  },
+  {
+   "heading": "Analysis"
+  },
+  {
+   "say": "Suggest three charts and a four-sentence summary I could put on a Summary tab, assuming sales rise from March to May and Gift boxes spike in May."
+  },
+  {
+   "heading": "New month"
+  },
+  {
+   "say": "A June batch of orders arrives. List the steps to append it and refresh every tab without breaking formulas."
+  }
+ ],
+ "note": "A local chat app on my own Ollama model stands in for the vendor product named in the title. Every prompt, name and dataset here is mine and fictional; the vendor connectors, schedules and live web search are not reproduced, so this is a partial run."
+}

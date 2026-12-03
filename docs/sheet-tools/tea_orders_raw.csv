@@ -1,0 +1,199 @@
+order_id,date,product,region,qty,unit_price
+T1146,5/13/2026,gift box - small,South,4,18.0
+T1011,3/3/2026,Peppermint,South,4,4.5
+T1035,Mar 12,Breakfast Blend,North,4,5.5
+T1168,May 21,Peppermint,South,2,4.5
+T1180,2026-05-01,gift box - small,South,2,18.0
+T1092,4/4/2026,Jasmine Pearls,South,3,9.0
+T1153,5/20/2026,Gift Box Small,North,2,18.0
+T1148,May 13,Jasmine Pearls,North,4,9.0
+T1050,Mar 5,Peppermint,North,4,4.5
+T1063,2026-04-26,earl grey,North,1,6.5
+T1173,5/12/2026,gift box - small,North,2,18.0
+T1039,3/5/2026,Earl Grey,North,2,6.5
+T1036,3/14/2026,Peppermint,South,4,4.5
+T1071,2026-04-01,Peppermint,South,3,4.5
+T1061,Apr 8,Breakfast Blend,North,2,5.5
+T1135,5/3/2026,Gift Box Large,South,2,32.0
+T1172,5/21/2026,Gift Box Small,South,3,18.0
+T1164,May 20,Gift Box Large,South,2,32.0
+T1187,2026-05-23,Earl grey ,North,1,6.5
+T1182,5/18/2026,Chamomile,North,1,5.0
+T1037,2026-03-03,Sencha,North,2,7.0
+T1085,Apr 10,Gift Box Large,North,2,32.0
+T1174,2026-05-27,Sencha,North,4,7.0
+T1008,2026-03-26,Sencha,South,4,7.0
+T1010,Mar 6,Peppermint,South,1,4.5
+T1053,Mar 24,Peppermint,South,4,4.5
+T1123,Apr 17,Gift Box Large,South,3,32.0
+T1003,3/19/2026,Earl grey ,South,1,6.5
+T1075,4/20/2026,Sencha,South,2,7.0
+T1066,4/8/2026,Peppermint,North,4,4.5
+T1069,Apr 6,Sencha,North,3,7.0
+T1062,Apr 10,Chamomile,South,2,5.0
+T1045,Mar 2,Jasmine Pearls,North,1,9.0
+T1141,May 7,Jasmine Pearls,North,4,9.0
+T1157,May 18,Chamomile,North,4,5.0
+T1015,3/25/2026,Chamomile,North,4,5.0
+T1078,Apr 21,jasmine pearls,North,4,9.0
+T1156,May 18,Earl grey ,North,4,6.5
+T1093,Apr 13,Gift Box Small,South,3,18.0
+T1009,3/24/2026,Gift Box Large,North,1,32.0
+T1162,2026-05-03,Breakfast Blend,South,3,5.5
+T1165,2026-05-20,Peppermint,North,2,4.5
+T1087,2026-04-15,Chamomile,North,1,5.0
+T1098,Apr 18,Sencha,South,3,7.0
+T1114,Apr 10,Gift Box Large,North,4,32.0
+T1014,3/15/2026,Peppermint,North,4,4.5
+T1117,May 8,Peppermint,South,2,4.5
+T1060,3/18/2026,gift box - small,North,1,18.0
+T1129,5/11/2026,earl grey,South,3,6.5
+T1167,5/2/2026,Peppermint,North,3,4.5
+T1002,3/3/2026,Gift Box Small,North,2,18.0
+T1175,May 21,Gift Box Large,North,1,32.0
+T1149,2026-05-03,Peppermint,North,1,4.5
+T1118,Apr 10,Breakfast Blend,North,3,5.5
+T1139,2026-05-17,Breakfast Blend,North,1,5.5
+T1052,Mar 17,gift box - small,North,3,18.0
+T1150,5/5/2026,Gift Box Small,South,2,18.0
+T1133,May 15,Breakfast Blend,North,2,5.5
+T1176,2026-05-18,Gift Box Large,North,1,32.0
+T1017,3/5/2026,gift box - small,South,3,18.0
+T1027,3/3/2026,Sencha,South,3,7.0
+T1086,Apr 3,Gift Box Large,South,1,32.0
+T1046,Mar 18,Earl Grey,South,2,6.5
+T1104,4/14/2026,gift box - small,North,4,18.0
+T1018,2026-03-13,Jasmine Pearls,North,2,9.0
+T1081,2026-04-15,Gift Box Large,South,3,32.0
+T1049,2026-03-08,Gift Box Small,South,1,18.0
+T1179,5/6/2026,Breakfast Blend,North,4,5.5
+T1103,Apr 11,jasmine pearls,North,1,9.0
+T1100,2026-04-22,Gift Box Small,North,1,18.0
+T1163,May 26,Gift Box Small,South,2,18.0
+T1033,2026-03-24,Peppermint,North,1,4.5
+T1086,Apr 3,Gift Box Large,South,1,32.0
+T1140,2026-05-27,Gift Box Large,South,2,32.0
+T1097,4/14/2026,Gift Box Large,South,4,32.0
+T1143,2026-05-11,gift box - small,North,1,18.0
+T1110,2026-04-17,Breakfast Blend,North,1,5.5
+T1107,2026-04-15,gift box - small,North,1,18.0
+T1124,May 15,Gift Box Small,North,3,18.0
+T1136,May 14,Jasmine Pearls,South,3,9.0
+T1031,2026-03-27,Gift Box Small,South,3,18.0
+T1090,Apr 16,Gift Box Large,North,4,32.0
+T1106,Apr 17,Jasmine Pearls,North,4,9.0
+T1079,4/24/2026,Breakfast Blend,South,3,5.5
+T1038,3/15/2026,Sencha,South,2,7.0
+T1034,Mar 7,Peppermint,North,4,4.5
+T1138,2026-05-05,gift box - small,South,3,18.0
+T1064,2026-04-18,jasmine pearls,South,1,9.0
+T1030,3/12/2026,jasmine pearls,North,2,9.0
+T1161,2026-05-03,Peppermint,South,2,4.5
+T1112,2026-04-17,Gift Box Small,North,3,18.0
+T1099,4/9/2026,Chamomile,North,3,5.0
+T1145,May 18,Gift Box Small,North,1,18.0
+T1119,May 7,gift box - small,North,4,18.0
+T1122,2026-05-23,Breakfast Blend,South,2,5.5
+T1188,2026-05-25,Breakfast Blend,North,2,5.5
+T1032,Mar 1,Chamomile,North,3,5.0
+T1115,Apr 18,Jasmine Pearls,South,1,9.0
+T1056,2026-03-25,Sencha,South,3,7.0
+T1155,2026-05-17,Gift Box Large,North,2,32.0
+T1021,3/17/2026,earl grey,South,4,6.5
+T1166,2026-05-21,Peppermint,South,1,4.5
+T1165,2026-05-20,Peppermint,North,2,4.5
+T1070,2026-04-11,Peppermint,South,2,4.5
+T1084,4/22/2026,Breakfast Blend,South,3,5.5
+T1057,2026-03-18,Gift Box Large,South,1,32.0
+T1019,3/8/2026,earl grey,North,3,6.5
+T1152,2026-05-26,jasmine pearls,North,4,9.0
+T1041,3/8/2026,Peppermint,South,2,4.5
+T1074,Apr 3,Sencha,South,2,7.0
+T1044,Mar 16,Breakfast Blend,South,1,5.5
+T1004,Mar 2,Sencha,North,1,7.0
+T1025,3/20/2026,Gift Box Small,South,3,18.0
+T1130,2026-05-24,Breakfast Blend,North,4,5.5
+T1116,Apr 16,Gift Box Small,North,4,18.0
+T1189,May 2,gift box - small,North,2,18.0
+T1096,4/26/2026,Gift Box Small,North,1,18.0
+T1076,4/25/2026,Earl grey ,North,1,6.5
+T1068,4/3/2026,gift box - small,North,3,18.0
+T1016,2026-03-28,Gift Box Large,South,4,32.0
+T1058,Apr 6,Gift Box Small,North,1,18.0
+T1177,2026-05-18,Gift Box Small,North,1,18.0
+T1029,3/1/2026,Chamomile,South,3,5.0
+T1080,4/28/2026,Chamomile,North,2,5.0
+T1113,Apr 19,jasmine pearls,North,1,9.0
+T1142,5/25/2026,Earl Grey,South,2,6.5
+T1048,Mar 5,Gift Box Small,South,3,18.0
+T1169,5/25/2026,Gift Box Small,North,3,18.0
+T1109,2026-04-27,Gift Box Large,North,2,32.0
+T1067,2026-04-02,Sencha,South,4,7.0
+T1077,Apr 5,Peppermint,South,1,4.5
+T1052,Mar 17,gift box - small,North,3,18.0
+T1095,2026-04-09,gift box - small,South,4,18.0
+T1006,3/23/2026,Breakfast Blend,North,4,5.5
+T1108,2026-04-25,Gift Box Large,North,4,32.0
+T1022,2026-03-04,Gift Box Large,North,1,32.0
+T1101,Apr 26,Gift Box Large,South,4,32.0
+T1102,2026-04-18,Jasmine Pearls,North,3,9.0
+T1159,May 15,Gift Box Large,South,1,32.0
+T1091,2026-04-11,Breakfast Blend,South,3,5.5
+T1083,2026-04-24,Chamomile,South,1,5.0
+T1026,Mar 16,Breakfast Blend,South,4,5.5
+T1185,May 24,Gift Box Large,North,2,32.0
+T1020,3/5/2026,gift box - small,South,2,18.0
+T1028,2026-03-23,Sencha,South,2,7.0
+T1042,3/24/2026,Peppermint,South,2,4.5
+T1127,5/16/2026,Gift Box Large,South,1,32.0
+T1059,Apr 3,Jasmine Pearls,North,4,9.0
+T1054,3/13/2026,Peppermint,North,1,4.5
+T1081,2026-04-15,Gift Box Large,South,3,32.0
+T1040,2026-03-28,Jasmine Pearls,South,2,9.0
+T1171,2026-05-20,gift box - small,North,4,18.0
+T1066,4/8/2026,Peppermint,North,4,4.5
+T1131,May 15,gift box - small,South,2,18.0
+T1178,May 18,Jasmine Pearls,North,4,9.0
+T1151,2026-05-10,Gift Box Small,South,4,18.0
+T1126,2026-05-23,Peppermint,South,3,4.5
+T1047,3/15/2026,Gift Box Large,South,2,32.0
+T1160,5/12/2026,Breakfast Blend,North,1,5.5
+T1024,3/5/2026,Breakfast Blend,North,1,5.5
+T1125,May 4,jasmine pearls,South,4,9.0
+T1108,2026-04-25,Gift Box Large,North,4,32.0
+T1001,2026-03-17,Jasmine Pearls,South,4,9.0
+T1013,Mar 23,Chamomile,South,3,5.0
+T1170,5/9/2026,Peppermint,North,2,4.5
+T1051,2026-03-04,gift box - small,North,2,18.0
+T1134,May 21,Gift Box Large,North,1,32.0
+T1000,2026-03-05,Gift Box Small,North,3,18.0
+T1181,May 4,Gift Box Small,South,1,18.0
+T1043,2026-03-17,earl grey,North,2,6.5
+T1186,2026-05-01,gift box - small,North,1,18.0
+T1147,May 10,Peppermint,North,3,4.5
+T1023,Mar 15,Sencha,North,1,7.0
+T1055,2026-04-26,Jasmine Pearls,South,3,9.0
+T1144,2026-05-14,Sencha,North,1,7.0
+T1137,May 12,Gift Box Large,North,2,32.0
+T1075,4/20/2026,Sencha,South,2,7.0
+T1120,2026-05-08,Earl grey ,South,1,6.5
+T1088,2026-04-05,Chamomile,South,1,5.0
+T1025,3/20/2026,Gift Box Small,South,3,18.0
+T1132,5/6/2026,Gift Box Large,North,3,32.0
+T1111,4/8/2026,Earl grey ,South,2,6.5
+T1184,May 11,gift box - small,North,1,18.0
+T1105,Apr 25,earl grey,South,2,6.5
+T1007,3/14/2026,Peppermint,South,3,4.5
+T1158,2026-05-12,Gift Box Large,North,4,32.0
+T1073,2026-04-19,earl grey,South,3,6.5
+T1121,2026-04-20,Sencha,North,2,7.0
+T1128,2026-05-15,gift box - small,North,3,18.0
+T1154,5/20/2026,Gift Box Large,North,1,32.0
+T1082,4/20/2026,Jasmine Pearls,North,3,9.0
+T1094,4/9/2026,Breakfast Blend,South,2,5.5
+T1183,2026-05-01,Gift Box Small,South,2,18.0
+T1012,Mar 15,Breakfast Blend,South,1,5.5
+T1072,2026-04-07,Jasmine Pearls,South,1,9.0
+T1065,4/21/2026,gift box - small,South,3,18.0
+T1089,Apr 8,Gift Box Large,North,2,32.0
+T1005,3/18/2026,Sencha,North,3,7.0

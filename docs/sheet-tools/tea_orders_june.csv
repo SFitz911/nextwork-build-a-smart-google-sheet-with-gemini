@@ -1,0 +1,41 @@
+order_id,date,product,region,qty,unit_price
+T2000,Jun 15,iced peach,South,3,5.5
+T2001,2026-06-28,iced peach,North,3,5.5
+T2002,2026-06-16,iced peach,North,2,5.5
+T2003,2026-06-10,Sencha,North,3,7.0
+T2004,6/13/2026,Gift Box Large,North,3,32.0
+T2005,2026-06-01,iced peach,North,1,5.5
+T2006,6/7/2026,Sencha,North,2,7.0
+T2007,6/11/2026,Gift Box Large,North,3,32.0
+T2008,Jun 8,Peppermint,North,3,4.5
+T2009,6/3/2026,Gift Box Large,South,2,32.0
+T2010,6/18/2026,Earl Grey,South,2,6.5
+T2011,6/25/2026,Sencha,South,1,7.0
+T2012,2026-06-03,iced peach,South,1,5.5
+T2013,Jun 28,Peppermint,North,1,4.5
+T2014,2026-06-28,Earl Grey,North,1,6.5
+T2015,6/16/2026,Gift Box Large,South,2,32.0
+T2016,6/3/2026,iced peach,North,3,5.5
+T2017,2026-06-09,Peppermint,South,2,4.5
+T2018,2026-06-01,Gift Box Large,North,1,32.0
+T2019,2026-06-23,Earl Grey,North,2,6.5
+T2020,2026-06-26,Gift Box Large,North,2,32.0
+T2021,6/17/2026,Sencha,North,2,7.0
+T2022,2026-06-21,Gift Box Large,South,2,32.0
+T2023,Jun 7,Earl Grey,South,1,6.5
+T2024,Jun 7,Sencha,North,1,7.0
+T2025,Jun 5,Sencha,South,1,7.0
+T2026,Jun 25,iced peach,South,2,5.5
+T2027,2026-06-03,Earl Grey,North,3,6.5
+T2028,2026-06-21,Sencha,South,2,7.0
+T2029,2026-06-20,Gift Box Large,South,3,32.0
+T2030,2026-06-05,Gift Box Large,North,2,32.0
+T2031,2026-06-08,iced peach,North,1,5.5
+T2032,2026-06-24,iced peach,South,2,5.5
+T2033,Jun 20,Earl Grey,North,1,6.5
+T2034,6/4/2026,Earl Grey,South,1,6.5
+T2035,Jun 24,Gift Box Large,South,3,32.0
+T2036,6/16/2026,Peppermint,North,3,4.5
+T2037,2026-06-03,Sencha,South,3,7.0
+T2038,6/21/2026,iced peach,North,2,5.5
+T2039,6/7/2026,Sencha,North,1,7.0

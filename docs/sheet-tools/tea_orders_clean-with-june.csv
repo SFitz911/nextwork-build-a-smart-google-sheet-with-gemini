@@ -1,0 +1,231 @@
+order_id,date,product,region,qty,unit_price,sales,category,month
+T1029,2026-03-01,Chamomile,South,3,5.0,15.0,Herbal,2026-03
+T1032,2026-03-01,Chamomile,North,3,5.0,15.0,Herbal,2026-03
+T1045,2026-03-02,Jasmine Pearls,North,1,9.0,9.0,Green,2026-03
+T1004,2026-03-02,Sencha,North,1,7.0,7.0,Green,2026-03
+T1002,2026-03-03,Gift Box Small,North,2,18.0,36.0,Gift,2026-03
+T1027,2026-03-03,Sencha,South,3,7.0,21.0,Green,2026-03
+T1037,2026-03-03,Sencha,North,2,7.0,14.0,Green,2026-03
+T1011,2026-03-03,Peppermint,South,4,4.5,18.0,Herbal,2026-03
+T1051,2026-03-04,Gift Box Small,North,2,18.0,36.0,Gift,2026-03
+T1022,2026-03-04,Gift Box Large,North,1,32.0,32.0,Gift,2026-03
+T1050,2026-03-05,Peppermint,North,4,4.5,18.0,Herbal,2026-03
+T1039,2026-03-05,Earl Grey,North,2,6.5,13.0,Black,2026-03
+T1020,2026-03-05,Gift Box Small,South,2,18.0,36.0,Gift,2026-03
+T1017,2026-03-05,Gift Box Small,South,3,18.0,54.0,Gift,2026-03
+T1048,2026-03-05,Gift Box Small,South,3,18.0,54.0,Gift,2026-03
+T1000,2026-03-05,Gift Box Small,North,3,18.0,54.0,Gift,2026-03
+T1024,2026-03-05,Breakfast Blend,North,1,5.5,5.5,Black,2026-03
+T1010,2026-03-06,Peppermint,South,1,4.5,4.5,Herbal,2026-03
+T1034,2026-03-07,Peppermint,North,4,4.5,18.0,Herbal,2026-03
+T1049,2026-03-08,Gift Box Small,South,1,18.0,18.0,Gift,2026-03
+T1019,2026-03-08,Earl Grey,North,3,6.5,19.5,Black,2026-03
+T1041,2026-03-08,Peppermint,South,2,4.5,9.0,Herbal,2026-03
+T1035,2026-03-12,Breakfast Blend,North,4,5.5,22.0,Black,2026-03
+T1030,2026-03-12,Jasmine Pearls,North,2,9.0,18.0,Green,2026-03
+T1018,2026-03-13,Jasmine Pearls,North,2,9.0,18.0,Green,2026-03
+T1054,2026-03-13,Peppermint,North,1,4.5,4.5,Herbal,2026-03
+T1036,2026-03-14,Peppermint,South,4,4.5,18.0,Herbal,2026-03
+T1007,2026-03-14,Peppermint,South,3,4.5,13.5,Herbal,2026-03
+T1047,2026-03-15,Gift Box Large,South,2,32.0,64.0,Gift,2026-03
+T1038,2026-03-15,Sencha,South,2,7.0,14.0,Green,2026-03
+T1012,2026-03-15,Breakfast Blend,South,1,5.5,5.5,Black,2026-03
+T1014,2026-03-15,Peppermint,North,4,4.5,18.0,Herbal,2026-03
+T1023,2026-03-15,Sencha,North,1,7.0,7.0,Green,2026-03
+T1026,2026-03-16,Breakfast Blend,South,4,5.5,22.0,Black,2026-03
+T1044,2026-03-16,Breakfast Blend,South,1,5.5,5.5,Black,2026-03
+T1052,2026-03-17,Gift Box Small,North,3,18.0,54.0,Gift,2026-03
+T1001,2026-03-17,Jasmine Pearls,South,4,9.0,36.0,Green,2026-03
+T1021,2026-03-17,Earl Grey,South,4,6.5,26.0,Black,2026-03
+T1043,2026-03-17,Earl Grey,North,2,6.5,13.0,Black,2026-03
+T1046,2026-03-18,Earl Grey,South,2,6.5,13.0,Black,2026-03
+T1057,2026-03-18,Gift Box Large,South,1,32.0,32.0,Gift,2026-03
+T1060,2026-03-18,Gift Box Small,North,1,18.0,18.0,Gift,2026-03
+T1005,2026-03-18,Sencha,North,3,7.0,21.0,Green,2026-03
+T1003,2026-03-19,Earl Grey,South,1,6.5,6.5,Black,2026-03
+T1025,2026-03-20,Gift Box Small,South,3,18.0,54.0,Gift,2026-03
+T1028,2026-03-23,Sencha,South,2,7.0,14.0,Green,2026-03
+T1006,2026-03-23,Breakfast Blend,North,4,5.5,22.0,Black,2026-03
+T1013,2026-03-23,Chamomile,South,3,5.0,15.0,Herbal,2026-03
+T1033,2026-03-24,Peppermint,North,1,4.5,4.5,Herbal,2026-03
+T1042,2026-03-24,Peppermint,South,2,4.5,9.0,Herbal,2026-03
+T1053,2026-03-24,Peppermint,South,4,4.5,18.0,Herbal,2026-03
+T1009,2026-03-24,Gift Box Large,North,1,32.0,32.0,Gift,2026-03
+T1015,2026-03-25,Chamomile,North,4,5.0,20.0,Herbal,2026-03
+T1056,2026-03-25,Sencha,South,3,7.0,21.0,Green,2026-03
+T1008,2026-03-26,Sencha,South,4,7.0,28.0,Green,2026-03
+T1031,2026-03-27,Gift Box Small,South,3,18.0,54.0,Gift,2026-03
+T1040,2026-03-28,Jasmine Pearls,South,2,9.0,18.0,Green,2026-03
+T1016,2026-03-28,Gift Box Large,South,4,32.0,128.0,Gift,2026-03
+T1071,2026-04-01,Peppermint,South,3,4.5,13.5,Herbal,2026-04
+T1067,2026-04-02,Sencha,South,4,7.0,28.0,Green,2026-04
+T1086,2026-04-03,Gift Box Large,South,1,32.0,32.0,Gift,2026-04
+T1074,2026-04-03,Sencha,South,2,7.0,14.0,Green,2026-04
+T1059,2026-04-03,Jasmine Pearls,North,4,9.0,36.0,Green,2026-04
+T1068,2026-04-03,Gift Box Small,North,3,18.0,54.0,Gift,2026-04
+T1092,2026-04-04,Jasmine Pearls,South,3,9.0,27.0,Green,2026-04
+T1077,2026-04-05,Peppermint,South,1,4.5,4.5,Herbal,2026-04
+T1088,2026-04-05,Chamomile,South,1,5.0,5.0,Herbal,2026-04
+T1069,2026-04-06,Sencha,North,3,7.0,21.0,Green,2026-04
+T1058,2026-04-06,Gift Box Small,North,1,18.0,18.0,Gift,2026-04
+T1072,2026-04-07,Jasmine Pearls,South,1,9.0,9.0,Green,2026-04
+T1111,2026-04-08,Earl Grey,South,2,6.5,13.0,Black,2026-04
+T1066,2026-04-08,Peppermint,North,4,4.5,18.0,Herbal,2026-04
+T1061,2026-04-08,Breakfast Blend,North,2,5.5,11.0,Black,2026-04
+T1089,2026-04-08,Gift Box Large,North,2,32.0,64.0,Gift,2026-04
+T1095,2026-04-09,Gift Box Small,South,4,18.0,72.0,Gift,2026-04
+T1099,2026-04-09,Chamomile,North,3,5.0,15.0,Herbal,2026-04
+T1094,2026-04-09,Breakfast Blend,South,2,5.5,11.0,Black,2026-04
+T1118,2026-04-10,Breakfast Blend,North,3,5.5,16.5,Black,2026-04
+T1114,2026-04-10,Gift Box Large,North,4,32.0,128.0,Gift,2026-04
+T1062,2026-04-10,Chamomile,South,2,5.0,10.0,Herbal,2026-04
+T1085,2026-04-10,Gift Box Large,North,2,32.0,64.0,Gift,2026-04
+T1103,2026-04-11,Jasmine Pearls,North,1,9.0,9.0,Green,2026-04
+T1070,2026-04-11,Peppermint,South,2,4.5,9.0,Herbal,2026-04
+T1091,2026-04-11,Breakfast Blend,South,3,5.5,16.5,Black,2026-04
+T1093,2026-04-13,Gift Box Small,South,3,18.0,54.0,Gift,2026-04
+T1097,2026-04-14,Gift Box Large,South,4,32.0,128.0,Gift,2026-04
+T1104,2026-04-14,Gift Box Small,North,4,18.0,72.0,Gift,2026-04
+T1081,2026-04-15,Gift Box Large,South,3,32.0,96.0,Gift,2026-04
+T1087,2026-04-15,Chamomile,North,1,5.0,5.0,Herbal,2026-04
+T1107,2026-04-15,Gift Box Small,North,1,18.0,18.0,Gift,2026-04
+T1090,2026-04-16,Gift Box Large,North,4,32.0,128.0,Gift,2026-04
+T1116,2026-04-16,Gift Box Small,North,4,18.0,72.0,Gift,2026-04
+T1123,2026-04-17,Gift Box Large,South,3,32.0,96.0,Gift,2026-04
+T1110,2026-04-17,Breakfast Blend,North,1,5.5,5.5,Black,2026-04
+T1112,2026-04-17,Gift Box Small,North,3,18.0,54.0,Gift,2026-04
+T1106,2026-04-17,Jasmine Pearls,North,4,9.0,36.0,Green,2026-04
+T1115,2026-04-18,Jasmine Pearls,South,1,9.0,9.0,Green,2026-04
+T1064,2026-04-18,Jasmine Pearls,South,1,9.0,9.0,Green,2026-04
+T1102,2026-04-18,Jasmine Pearls,North,3,9.0,27.0,Green,2026-04
+T1098,2026-04-18,Sencha,South,3,7.0,21.0,Green,2026-04
+T1113,2026-04-19,Jasmine Pearls,North,1,9.0,9.0,Green,2026-04
+T1073,2026-04-19,Earl Grey,South,3,6.5,19.5,Black,2026-04
+T1121,2026-04-20,Sencha,North,2,7.0,14.0,Green,2026-04
+T1075,2026-04-20,Sencha,South,2,7.0,14.0,Green,2026-04
+T1082,2026-04-20,Jasmine Pearls,North,3,9.0,27.0,Green,2026-04
+T1078,2026-04-21,Jasmine Pearls,North,4,9.0,36.0,Green,2026-04
+T1065,2026-04-21,Gift Box Small,South,3,18.0,54.0,Gift,2026-04
+T1100,2026-04-22,Gift Box Small,North,1,18.0,18.0,Gift,2026-04
+T1084,2026-04-22,Breakfast Blend,South,3,5.5,16.5,Black,2026-04
+T1083,2026-04-24,Chamomile,South,1,5.0,5.0,Herbal,2026-04
+T1079,2026-04-24,Breakfast Blend,South,3,5.5,16.5,Black,2026-04
+T1108,2026-04-25,Gift Box Large,North,4,32.0,128.0,Gift,2026-04
+T1076,2026-04-25,Earl Grey,North,1,6.5,6.5,Black,2026-04
+T1105,2026-04-25,Earl Grey,South,2,6.5,13.0,Black,2026-04
+T1096,2026-04-26,Gift Box Small,North,1,18.0,18.0,Gift,2026-04
+T1063,2026-04-26,Earl Grey,North,1,6.5,6.5,Black,2026-04
+T1055,2026-04-26,Jasmine Pearls,South,3,9.0,27.0,Green,2026-04
+T1101,2026-04-26,Gift Box Large,South,4,32.0,128.0,Gift,2026-04
+T1109,2026-04-27,Gift Box Large,North,2,32.0,64.0,Gift,2026-04
+T1080,2026-04-28,Chamomile,North,2,5.0,10.0,Herbal,2026-04
+T1186,2026-05-01,Gift Box Small,North,1,18.0,18.0,Gift,2026-05
+T1183,2026-05-01,Gift Box Small,South,2,18.0,36.0,Gift,2026-05
+T1180,2026-05-01,Gift Box Small,South,2,18.0,36.0,Gift,2026-05
+T1167,2026-05-02,Peppermint,North,3,4.5,13.5,Herbal,2026-05
+T1189,2026-05-02,Gift Box Small,North,2,18.0,36.0,Gift,2026-05
+T1149,2026-05-03,Peppermint,North,1,4.5,4.5,Herbal,2026-05
+T1162,2026-05-03,Breakfast Blend,South,3,5.5,16.5,Black,2026-05
+T1135,2026-05-03,Gift Box Large,South,2,32.0,64.0,Gift,2026-05
+T1161,2026-05-03,Peppermint,South,2,4.5,9.0,Herbal,2026-05
+T1181,2026-05-04,Gift Box Small,South,1,18.0,18.0,Gift,2026-05
+T1125,2026-05-04,Jasmine Pearls,South,4,9.0,36.0,Green,2026-05
+T1138,2026-05-05,Gift Box Small,South,3,18.0,54.0,Gift,2026-05
+T1150,2026-05-05,Gift Box Small,South,2,18.0,36.0,Gift,2026-05
+T1179,2026-05-06,Breakfast Blend,North,4,5.5,22.0,Black,2026-05
+T1132,2026-05-06,Gift Box Large,North,3,32.0,96.0,Gift,2026-05
+T1141,2026-05-07,Jasmine Pearls,North,4,9.0,36.0,Green,2026-05
+T1119,2026-05-07,Gift Box Small,North,4,18.0,72.0,Gift,2026-05
+T1117,2026-05-08,Peppermint,South,2,4.5,9.0,Herbal,2026-05
+T1120,2026-05-08,Earl Grey,South,1,6.5,6.5,Black,2026-05
+T1170,2026-05-09,Peppermint,North,2,4.5,9.0,Herbal,2026-05
+T1151,2026-05-10,Gift Box Small,South,4,18.0,72.0,Gift,2026-05
+T1147,2026-05-10,Peppermint,North,3,4.5,13.5,Herbal,2026-05
+T1184,2026-05-11,Gift Box Small,North,1,18.0,18.0,Gift,2026-05
+T1129,2026-05-11,Earl Grey,South,3,6.5,19.5,Black,2026-05
+T1143,2026-05-11,Gift Box Small,North,1,18.0,18.0,Gift,2026-05
+T1137,2026-05-12,Gift Box Large,North,2,32.0,64.0,Gift,2026-05
+T1160,2026-05-12,Breakfast Blend,North,1,5.5,5.5,Black,2026-05
+T1158,2026-05-12,Gift Box Large,North,4,32.0,128.0,Gift,2026-05
+T1173,2026-05-12,Gift Box Small,North,2,18.0,36.0,Gift,2026-05
+T1146,2026-05-13,Gift Box Small,South,4,18.0,72.0,Gift,2026-05
+T1148,2026-05-13,Jasmine Pearls,North,4,9.0,36.0,Green,2026-05
+T1136,2026-05-14,Jasmine Pearls,South,3,9.0,27.0,Green,2026-05
+T1144,2026-05-14,Sencha,North,1,7.0,7.0,Green,2026-05
+T1131,2026-05-15,Gift Box Small,South,2,18.0,36.0,Gift,2026-05
+T1124,2026-05-15,Gift Box Small,North,3,18.0,54.0,Gift,2026-05
+T1128,2026-05-15,Gift Box Small,North,3,18.0,54.0,Gift,2026-05
+T1133,2026-05-15,Breakfast Blend,North,2,5.5,11.0,Black,2026-05
+T1159,2026-05-15,Gift Box Large,South,1,32.0,32.0,Gift,2026-05
+T1127,2026-05-16,Gift Box Large,South,1,32.0,32.0,Gift,2026-05
+T1139,2026-05-17,Breakfast Blend,North,1,5.5,5.5,Black,2026-05
+T1155,2026-05-17,Gift Box Large,North,2,32.0,64.0,Gift,2026-05
+T1178,2026-05-18,Jasmine Pearls,North,4,9.0,36.0,Green,2026-05
+T1145,2026-05-18,Gift Box Small,North,1,18.0,18.0,Gift,2026-05
+T1156,2026-05-18,Earl Grey,North,4,6.5,26.0,Black,2026-05
+T1176,2026-05-18,Gift Box Large,North,1,32.0,32.0,Gift,2026-05
+T1182,2026-05-18,Chamomile,North,1,5.0,5.0,Herbal,2026-05
+T1177,2026-05-18,Gift Box Small,North,1,18.0,18.0,Gift,2026-05
+T1157,2026-05-18,Chamomile,North,4,5.0,20.0,Herbal,2026-05
+T1154,2026-05-20,Gift Box Large,North,1,32.0,32.0,Gift,2026-05
+T1165,2026-05-20,Peppermint,North,2,4.5,9.0,Herbal,2026-05
+T1164,2026-05-20,Gift Box Large,South,2,32.0,64.0,Gift,2026-05
+T1171,2026-05-20,Gift Box Small,North,4,18.0,72.0,Gift,2026-05
+T1153,2026-05-20,Gift Box Small,North,2,18.0,36.0,Gift,2026-05
+T1175,2026-05-21,Gift Box Large,North,1,32.0,32.0,Gift,2026-05
+T1172,2026-05-21,Gift Box Small,South,3,18.0,54.0,Gift,2026-05
+T1168,2026-05-21,Peppermint,South,2,4.5,9.0,Herbal,2026-05
+T1166,2026-05-21,Peppermint,South,1,4.5,4.5,Herbal,2026-05
+T1134,2026-05-21,Gift Box Large,North,1,32.0,32.0,Gift,2026-05
+T1122,2026-05-23,Breakfast Blend,South,2,5.5,11.0,Black,2026-05
+T1187,2026-05-23,Earl Grey,North,1,6.5,6.5,Black,2026-05
+T1126,2026-05-23,Peppermint,South,3,4.5,13.5,Herbal,2026-05
+T1130,2026-05-24,Breakfast Blend,North,4,5.5,22.0,Black,2026-05
+T1185,2026-05-24,Gift Box Large,North,2,32.0,64.0,Gift,2026-05
+T1188,2026-05-25,Breakfast Blend,North,2,5.5,11.0,Black,2026-05
+T1142,2026-05-25,Earl Grey,South,2,6.5,13.0,Black,2026-05
+T1169,2026-05-25,Gift Box Small,North,3,18.0,54.0,Gift,2026-05
+T1152,2026-05-26,Jasmine Pearls,North,4,9.0,36.0,Green,2026-05
+T1163,2026-05-26,Gift Box Small,South,2,18.0,36.0,Gift,2026-05
+T1140,2026-05-27,Gift Box Large,South,2,32.0,64.0,Gift,2026-05
+T1174,2026-05-27,Sencha,North,4,7.0,28.0,Green,2026-05
+T2018,2026-06-01,Gift Box Large,North,1,32.0,32.0,Gift,2026-06
+T2005,2026-06-01,Iced Peach,North,1,5.5,5.5,Unsorted,2026-06
+T2016,2026-06-03,Iced Peach,North,3,5.5,16.5,Unsorted,2026-06
+T2009,2026-06-03,Gift Box Large,South,2,32.0,64.0,Gift,2026-06
+T2027,2026-06-03,Earl Grey,North,3,6.5,19.5,Black,2026-06
+T2037,2026-06-03,Sencha,South,3,7.0,21.0,Green,2026-06
+T2012,2026-06-03,Iced Peach,South,1,5.5,5.5,Unsorted,2026-06
+T2034,2026-06-04,Earl Grey,South,1,6.5,6.5,Black,2026-06
+T2030,2026-06-05,Gift Box Large,North,2,32.0,64.0,Gift,2026-06
+T2025,2026-06-05,Sencha,South,1,7.0,7.0,Green,2026-06
+T2023,2026-06-07,Earl Grey,South,1,6.5,6.5,Black,2026-06
+T2024,2026-06-07,Sencha,North,1,7.0,7.0,Green,2026-06
+T2006,2026-06-07,Sencha,North,2,7.0,14.0,Green,2026-06
+T2039,2026-06-07,Sencha,North,1,7.0,7.0,Green,2026-06
+T2031,2026-06-08,Iced Peach,North,1,5.5,5.5,Unsorted,2026-06
+T2008,2026-06-08,Peppermint,North,3,4.5,13.5,Herbal,2026-06
+T2017,2026-06-09,Peppermint,South,2,4.5,9.0,Herbal,2026-06
+T2003,2026-06-10,Sencha,North,3,7.0,21.0,Green,2026-06
+T2007,2026-06-11,Gift Box Large,North,3,32.0,96.0,Gift,2026-06
+T2004,2026-06-13,Gift Box Large,North,3,32.0,96.0,Gift,2026-06
+T2000,2026-06-15,Iced Peach,South,3,5.5,16.5,Unsorted,2026-06
+T2036,2026-06-16,Peppermint,North,3,4.5,13.5,Herbal,2026-06
+T2002,2026-06-16,Iced Peach,North,2,5.5,11.0,Unsorted,2026-06
+T2015,2026-06-16,Gift Box Large,South,2,32.0,64.0,Gift,2026-06
+T2021,2026-06-17,Sencha,North,2,7.0,14.0,Green,2026-06
+T2010,2026-06-18,Earl Grey,South,2,6.5,13.0,Black,2026-06
+T2029,2026-06-20,Gift Box Large,South,3,32.0,96.0,Gift,2026-06
+T2033,2026-06-20,Earl Grey,North,1,6.5,6.5,Black,2026-06
+T2022,2026-06-21,Gift Box Large,South,2,32.0,64.0,Gift,2026-06
+T2028,2026-06-21,Sencha,South,2,7.0,14.0,Green,2026-06
+T2038,2026-06-21,Iced Peach,North,2,5.5,11.0,Unsorted,2026-06
+T2019,2026-06-23,Earl Grey,North,2,6.5,13.0,Black,2026-06
+T2032,2026-06-24,Iced Peach,South,2,5.5,11.0,Unsorted,2026-06
+T2035,2026-06-24,Gift Box Large,South,3,32.0,96.0,Gift,2026-06
+T2026,2026-06-25,Iced Peach,South,2,5.5,11.0,Unsorted,2026-06
+T2011,2026-06-25,Sencha,South,1,7.0,7.0,Green,2026-06
+T2020,2026-06-26,Gift Box Large,North,2,32.0,64.0,Gift,2026-06
+T2001,2026-06-28,Iced Peach,North,3,5.5,16.5,Unsorted,2026-06
+T2013,2026-06-28,Peppermint,North,1,4.5,4.5,Herbal,2026-06
+T2014,2026-06-28,Earl Grey,North,1,6.5,6.5,Black,2026-06
